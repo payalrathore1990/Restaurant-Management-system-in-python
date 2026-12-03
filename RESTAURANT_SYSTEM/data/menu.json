@@ -1,0 +1,80 @@
+[
+    {
+        "id": 1,
+        "name": "Paneer Tikka",
+        "category": "Starters",
+        "price": 220
+    },
+    {
+        "id": 2,
+        "name": "Veg Spring Roll",
+        "category": "Starters",
+        "price": 140
+    },
+    {
+        "id": 3,
+        "name": "Chilli Potato",
+        "category": "Starters",
+        "price": 130
+    },
+    {
+        "id": 4,
+        "name": "Shahi Paneer",
+        "category": "Main Course",
+        "price": 260
+    },
+    {
+        "id": 5,
+        "name": "Dal Makhani",
+        "category": "Main Course",
+        "price": 210
+    },
+    {
+        "id": 6,
+        "name": "Mix Veg",
+        "category": "Main Course",
+        "price": 180
+    },
+    {
+        "id": 7,
+        "name": "Butter Naan",
+        "category": "Breads",
+        "price": 45
+    },
+    {
+        "id": 8,
+        "name": "Tandoori Roti",
+        "category": "Breads",
+        "price": 20
+    },
+    {
+        "id": 9,
+        "name": "Veg Biryani",
+        "category": "Rice",
+        "price": 190
+    },
+    {
+        "id": 10,
+        "name": "Cold Coffee",
+        "category": "Beverages",
+        "price": 90
+    },
+    {
+        "id": 11,
+        "name": "Masala Chai",
+        "category": "Beverages",
+        "price": 40
+    },
+    {
+        "id": 12,
+        "name": "Gulab Jamun",
+        "category": "Dessert",
+        "price": 70
+    },
+    {
+        "id": 13,
+        "name": "veg maggie",
+        "category": "brverages",
+        "price": 80
+    }
+]
